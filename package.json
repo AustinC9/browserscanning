@@ -1,7 +1,7 @@
 {
   "name": "dwt-react-advanced",
   "version": "0.1.0",
-  "homepage": ".",
+  "homepage": "https://github.com/AustinC9/browserscanning",
   "private": true,
   "dependencies": {
     "@testing-library/jest-dom": "^5.16.5",
@@ -17,7 +17,8 @@
     "start": "ncp node_modules/dwt/dist public/dwt-resources && react-scripts start",
     "build": "react-scripts build && ncp node_modules/dwt/dist build/dwt-resources",
     "test": "ncp node_modules/dwt/dist public/dwt-resources && react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "deploy" : "npm run build&&gh-pages -d build"
   },
   "eslintConfig": {
     "extends": "react-app"
@@ -33,5 +34,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
