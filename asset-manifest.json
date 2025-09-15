@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/AustinC9/browserscanning/static/css/main.7f0214e7.css",
+    "main.js": "/AustinC9/browserscanning/static/js/main.f98982e6.js",
+    "static/css/765.8aec0570.chunk.css": "/AustinC9/browserscanning/static/css/765.8aec0570.chunk.css",
+    "static/js/765.a4c7fcfe.chunk.js": "/AustinC9/browserscanning/static/js/765.a4c7fcfe.chunk.js",
+    "static/css/141.7123aa3b.chunk.css": "/AustinC9/browserscanning/static/css/141.7123aa3b.chunk.css",
+    "static/js/141.bfa5be9d.chunk.js": "/AustinC9/browserscanning/static/js/141.bfa5be9d.chunk.js",
+    "static/media/logo-dynamsoft-white-159X39.svg": "/AustinC9/browserscanning/static/media/logo-dynamsoft-white-159X39.eddbb111b542e17b318c95a2f1b7123e.svg",
+    "static/media/logo.svg": "/AustinC9/browserscanning/static/media/logo.2d27ead7c10f774c5306bcf3c257a728.svg",
+    "static/media/icon-dwt.svg": "/AustinC9/browserscanning/static/media/icon-dwt.04539da945b0cb30a805fb6163786591.svg",
+    "index.html": "/AustinC9/browserscanning/index.html",
+    "main.7f0214e7.css.map": "/AustinC9/browserscanning/static/css/main.7f0214e7.css.map",
+    "main.f98982e6.js.map": "/AustinC9/browserscanning/static/js/main.f98982e6.js.map",
+    "765.8aec0570.chunk.css.map": "/AustinC9/browserscanning/static/css/765.8aec0570.chunk.css.map",
+    "765.a4c7fcfe.chunk.js.map": "/AustinC9/browserscanning/static/js/765.a4c7fcfe.chunk.js.map",
+    "141.7123aa3b.chunk.css.map": "/AustinC9/browserscanning/static/css/141.7123aa3b.chunk.css.map",
+    "141.bfa5be9d.chunk.js.map": "/AustinC9/browserscanning/static/js/141.bfa5be9d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f0214e7.css",
+    "static/js/main.f98982e6.js"
+  ]
+}
